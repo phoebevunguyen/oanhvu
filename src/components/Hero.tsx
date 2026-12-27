@@ -3,7 +3,7 @@
 import React from 'react';
 import { useLanguage } from '@/context/LanguageContext';
 import { motion } from 'framer-motion';
-import { Sparkles, ArrowRight } from 'lucide-react';
+import { Sparkles, ArrowRight, ExternalLink } from 'lucide-react';
 
 export default function Hero() {
   const { t } = useLanguage();
@@ -56,6 +56,15 @@ export default function Hero() {
               className="flex items-center justify-center border-2 border-slate-200 hover:border-slate-300 text-slate-700 font-semibold px-6 py-3.5 rounded-full hover:bg-slate-50 transition-all cursor-pointer"
             >
               {t.nav.portfolio}
+            </a>
+            <a
+              href="https://www.imdb.com/name/nm18321750/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center justify-center space-x-2 border-2 border-slate-200 hover:border-amber-300 text-slate-700 hover:text-amber-700 font-semibold px-6 py-3.5 rounded-full hover:bg-amber-50/70 transition-all cursor-pointer"
+            >
+              <span>IMDB</span>
+              <ExternalLink size={15} className="text-slate-400 group-hover:text-amber-600 transition-colors" />
             </a>
           </div>
         </motion.div>

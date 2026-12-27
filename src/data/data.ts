@@ -236,12 +236,12 @@ export const content: {
         year: '2026',
         role: 'Biên kịch',
         company: '89s Group',
-        achievements: 'Khởi chiếu rạp 30/10/2026',
+        achievements: 'Đề cử hạng mục "Sáng tạo xuất sắc" tại giải thưởng Ngôi Sao Xanh',
         category: 'released',
         categoryLabel: 'Phim điện ảnh',
         summary: 'Tác phẩm điện ảnh kinh dị – trinh thám của 89s Group do đạo diễn Hoàng Lê thực hiện. Với câu hỏi đầy ám ảnh "Có một giọng hát đáng chết?", bộ phim dẫn dắt khán giả vào hành trình giải mã vụ án mạng kỳ bí đan xen những yếu tố tâm lý kịch tính.',
         poster: '/images/anmangkaraoke-poster.jpg',
-        gallery: ['/images/anmangkaraoke-hinh1.jpg', '/images/anmangkaraoke-hinh2.jpg'],
+        gallery: ['/images/anmangkaraoke-hinh1.jpg', '/images/anmangkaraoke-hinh2.jpg', '/images/anmangkaraoke-hinh3.jpg'],
       },
       {
         id: 'proj2',
@@ -461,6 +461,16 @@ export const content: {
     ],
     coursesList: [
       {
+        name: 'Storytelling Workshop by Kay Nguyen',
+        organization: 'A Type Machine',
+        date: 'Nov 2026',
+      },
+      {
+        name: 'Script Writer Workshop by Totochan & Kim Ly Bac',
+        organization: 'Trigger Film Academy',
+        date: 'Aug 2026',
+      },
+      {
         name: 'Rewriting the Script in Practical Filmmaking',
         organization: 'Chanh Phuong Films',
         date: 'Sep 2025',
@@ -626,12 +636,12 @@ export const content: {
         year: '2026',
         role: 'Screenwriter',
         company: '89s Group',
-        achievements: 'Theatrical Release (Oct 30, 2026)',
+        achievements: 'Nominated for "Best Creative" at Ngôi Sao Xanh Awards',
         category: 'released',
         categoryLabel: 'Feature Film',
         summary: 'A horror-mystery theatrical feature film produced by 89s Group and directed by Hoang Le. Centered around the haunting tagline "Is there a voice worth killing for?", the story draws audiences into unraveling a chilling murder mystery filled with psychological suspense.',
         poster: '/images/anmangkaraoke-poster.jpg',
-        gallery: ['/images/anmangkaraoke-hinh1.jpg', '/images/anmangkaraoke-hinh2.jpg'],
+        gallery: ['/images/anmangkaraoke-hinh1.jpg', '/images/anmangkaraoke-hinh2.jpg', '/images/anmangkaraoke-hinh3.jpg'],
       },
       {
         id: 'proj2',
@@ -850,6 +860,16 @@ export const content: {
       },
     ],
     coursesList: [
+      {
+        name: 'Storytelling Workshop by Kay Nguyen',
+        organization: 'A Type Machine',
+        date: 'Nov 2026',
+      },
+      {
+        name: 'Script Writer Workshop by Totochan & Kim Ly Bac',
+        organization: 'Trigger Film Academy',
+        date: 'Aug 2026',
+      },
       {
         name: 'Rewriting the Script in Practical Filmmaking',
         organization: 'Chanh Phuong Films',
