@@ -32,7 +32,7 @@ export interface ProjectItem {
 
 export interface AwardItem {
   title: string;
-  description: string;
+  description: string | string[];
 }
 
 export interface CourseItem {
@@ -451,6 +451,20 @@ export const content: {
     ],
     awardsList: [
       {
+        title: 'Quỷ Cẩu',
+        description: [
+          'Thắng giải Phim hay nhất (Best Feature Film) tại Liên hoan phim Kanazawa 2024 (Nhật Bản).',
+          'Thắng giải Phim điện ảnh được khán giả bình chọn/yêu thích nhất tại Liên hoan phim Việt Nam lần thứ 24 (2025).',
+        ],
+      },
+      {
+        title: 'Siêu Lừa Gặp Siêu Lầy',
+        description: [
+          'Thắng giải Phim Việt Nam được yêu thích nhất do khán giả bình chọn tại "Liên hoan phim châu Á Đà Nẵng lần thứ 1 (DANAFF 2023)".',
+          'Thắng giải Phim được yêu thích nhất (do khán giả bình chọn) thuộc Chương trình phim toàn cảnh tại "Liên hoan phim Việt Nam lần thứ 23 (2023)".',
+        ],
+      },
+      {
         title: 'Thiên Tài Của Mẹ',
         description: 'Thắng giải "Phim Ngắn Xuất Sắc Nhất" tại cuộc thi 14-Day Short Film 2023.',
       },
@@ -850,6 +864,20 @@ export const content: {
       },
     ],
     awardsList: [
+      {
+        title: 'Quỷ Cẩu',
+        description: [
+          'Won Best Feature Film at the Kanazawa Film Festival 2024 (Japan).',
+          'Won Audience Choice Award for Most Favorite Feature Film at the 24th Vietnam Film Festival (2025).',
+        ],
+      },
+      {
+        title: 'Siêu Lừa Gặp Siêu Lầy',
+        description: [
+          'Won Audience Choice Award for Most Favorite Vietnamese Film at the 1st Da Nang Asian Film Festival (DANAFF 2023).',
+          'Won Audience Choice Award for Most Favorite Film (Panorama Program) at the 23rd Vietnam Film Festival (2023).',
+        ],
+      },
       {
         title: 'Thiên Tài Của Mẹ',
         description: 'Won "Best Short Film" at the 14-Day Short Film 2023 competition.',

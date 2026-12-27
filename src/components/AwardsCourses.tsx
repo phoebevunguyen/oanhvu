@@ -53,9 +53,20 @@ export default function AwardsCourses() {
                       <h4 className="font-heading font-bold text-slate-800 text-base leading-snug">
                         {award.title}
                       </h4>
-                      <p className="text-slate-500 text-sm font-light leading-relaxed">
-                        {award.description}
-                      </p>
+                      {Array.isArray(award.description) ? (
+                        <ul className="space-y-1.5 pt-1">
+                          {award.description.map((line, i) => (
+                            <li key={i} className="flex items-start space-x-2 text-slate-500 text-sm font-light leading-relaxed">
+                              <span className="w-1.5 h-1.5 rounded-full bg-accent-pink shrink-0 mt-2" />
+                              <span>{line}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      ) : (
+                        <p className="text-slate-500 text-sm font-light leading-relaxed">
+                          {award.description}
+                        </p>
+                      )}
                     </div>
                   </div>
                 </motion.div>
